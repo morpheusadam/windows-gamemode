@@ -1,0 +1,11 @@
+GameMode.exe
+install.log
+*.bak
+*.bak-*
+*.log
+config.json
+state.json
+elevated-state.json
+movie-state.json
+*.key
+.env
